@@ -65,7 +65,7 @@ Cross-cutting thematic repositories that operate across multiple biomes.
 - **Methodology (ATBD):** [Collection 1](https://argentina.mapbiomas.org/wp-content/uploads/sites/8/2026/12/mapbiomas-argentina-fire-atbd-col01-v3.pdf)
 
 ### 🏔️ Glaciers
-- **Repository:** 
+- **Repository:** https://github.com/mapbiomas/argentina-glaciers
 - **Description:** Mapping and monitoring of glaciers and related cryospheric dynamics in Argentina.
 - **Methodology (ATBD):** [Collection 1](https://argentina.mapbiomas.org/wp-content/uploads/sites/8/2026/09/ATBD_MapBiomas_Glaciers_Argentina_EN.docx.pdf)
 
